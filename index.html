@@ -159,6 +159,37 @@ html.torch #torch{display:block}
 #torch.on .sw{fill:#3ef0a5}
 #torch.on .beam{opacity:.3}
 @media(prefers-reduced-motion:reduce){#dim{transition:opacity .2s}}
+/* Slide ngang đầu trang: 5 công cụ cho người mới, chữ chìm phía sau */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.slider{border-radius:20px;background:var(--panel);margin-bottom:22px}
+.slider .vp{position:relative;overflow:hidden;border-radius:18px;z-index:1;container-type:inline-size}
+.slider .chim{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;z-index:0;overflow:hidden}
+.slider .chim{justify-items:end;padding-right:5cqi}
+.slider .chim span{font:800 italic 9.5cqi/.95 "Be Vietnam Pro",sans-serif;letter-spacing:.02em;white-space:nowrap;text-align:right;color:#ffffff0c;-webkit-text-stroke:1.5px #ffffff30;transform:rotate(-7deg);text-shadow:0 0 30px #00e5ff26}
+@media(max-width:600px){.slider .chim{place-items:end end;padding-bottom:30%}.slider .chim span{font-size:13cqi}}
+.slider .track{display:flex;transition:transform .55s cubic-bezier(.3,.8,.3,1);position:relative;z-index:1}
+.slide{flex:0 0 100%;display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:clamp(16px,3vw,30px);align-items:center;padding:clamp(18px,2.6vw,28px) clamp(18px,3vw,32px) 50px;min-height:300px}
+.slide .mark{position:relative;aspect-ratio:1;border-radius:28%;display:grid;place-items:center;font:800 italic clamp(64px,8vw,104px)/1 "Be Vietnam Pro",sans-serif;color:#fff;box-shadow:0 18px 40px #0009,inset 0 2px 0 #ffffff40;text-shadow:0 4px 18px #0006}
+.slide .mark i{position:absolute;left:10px;top:8px;font:700 normal 15px Inter,sans-serif;opacity:.85;text-shadow:none}
+.slide small{color:var(--c3);font-weight:600;font-size:14px}
+.slide h2{font-size:clamp(30px,3.6vw,46px);font-style:italic;margin:2px 0 6px}
+.slide .la{margin:0 0 10px;color:var(--ink);font-size:16.5px}
+.slide ul{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:4px;color:var(--mute);font-size:15px}
+.slide li::before{content:"✓";color:var(--ok);font-weight:700;margin-right:8px}
+.slide .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.slide .free{font-size:13.5px;color:var(--ok);border:1px solid #3ef0a555;border-radius:999px;padding:4px 10px}
+.slider .nav{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;align-items:center;gap:6px;z-index:3}
+.slider .dot{width:28px;height:28px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.slider .dot::before{content:"";width:9px;height:9px;border-radius:50%;background:#ffffff40;transition:width .3s,background .3s}
+.slider .dot[aria-current=true]::before{width:26px;border-radius:5px;background:linear-gradient(90deg,var(--c1),var(--c3))}
+.slider .arr{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#07061acc;color:var(--ink);font:600 20px/1 Inter,sans-serif;cursor:pointer;display:grid;place-items:center}
+.slider .arr.l{left:8px}.slider .arr.r{right:8px}
+.slider .arr:hover{border-color:var(--c1);color:var(--c1)}
+.slider .bar{position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,var(--c1),var(--c3));z-index:3}
+.slider .bar.run{width:100%;transition:width linear}
+@media(min-width:901px){.slide{padding-inline:64px}}
+@media(max-width:600px){.slide{grid-template-columns:minmax(0,1fr);text-align:left;min-height:0}.slide .mark{width:96px;font-size:56px}.slider .arr{display:none}}
+@media(prefers-reduced-motion:reduce){.slider .track{transition:none}.slider .bar{display:none}}
 /* Khung giới thiệu sách tự hiện (z 50: trên lớp tối của đèn pin, dưới đèn pin) */
 #pop{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px;background:#03021099;backdrop-filter:blur(4px);opacity:0;transition:opacity .3s}
 #pop[hidden]{display:none}
@@ -205,8 +236,8 @@ html.torch #torch{display:block}
   <div class="wrap">
     <div class="badge"><img src="img/logo.png" alt="Logo Đông Hoàng AI LAB"></div>
     <div>
-      <h1>Mỗi video <span>một skill AI</span> cài là chạy</h1>
-      <p class="lead">Kho skill Claude Code của kênh Đông Hoàng AI LAB. Xem video, bấm chép câu lệnh, dán vào Claude Code là xong.</p>
+      <h1 class="sr">Đông Hoàng AI LAB: mỗi video một skill AI cài là chạy</h1>
+      <section class="slider led" id="slider" aria-roledescription="carousel" aria-label="5 công cụ AI cho người mới"></section>
       <div class="figs" id="figs"></div>
       <div id="newest"></div>
     </div>
@@ -308,6 +339,55 @@ html.torch #torch{display:block}
       <p><b>${esc(b.phu || "")}</b>${b.phu ? ". " : ""}${esc(b.tom)}</p>
       ${b.link ? `<a class="btn main" href="${esc(b.link)}" target="_blank" rel="sponsored noopener">Xem sách</a>` : ""}</div>
     </article>`).join("");
+
+  // Slide ngang đầu trang (window.SLIDE trong menu.js)
+  const SL = window.SLIDE || {}, CC = Array.isArray(SL.cac) ? SL.cac : [], sl = document.getElementById("slider");
+  if (!CC.length) sl.hidden = true; else {
+    sl.innerHTML = `<div class="vp">
+        <div class="chim" aria-hidden="true"><span>${(w => [w.slice(0, Math.ceil(w.length / 2)), w.slice(Math.ceil(w.length / 2))].map(x => esc(x.join(" "))).join("<br>"))(String(SL.chuChim || "").split(/\s+/))}</span></div>
+        <div class="track">${CC.map((c, i) => `
+          <article class="slide" role="group" aria-roledescription="slide" aria-label="${i + 1} trên ${CC.length}: ${esc(c.ten)}" ${i ? 'aria-hidden="true"' : ""}>
+            <div class="mark" style="background:linear-gradient(140deg,${esc((c.mau || [])[0] || "#7b5cff")},${esc((c.mau || [])[1] || "#ff3dd8")})"><i>${i + 1}/${CC.length}</i>${esc(c.ky || c.ten[0])}</div>
+            <div><small>${esc(SL.tieuDe || "")} · ${i + 1}/${CC.length}</small>
+              <h2>${esc(c.ten)}</h2><p class="la">${esc(c.la)}</p>
+              <ul>${(c.dung || []).map(d => `<li>${esc(d)}</li>`).join("")}</ul>
+              <div class="row">${c.link ? `<a class="btn main" href="${esc(c.link)}" target="_blank" rel="noopener" ${i ? 'tabindex="-1"' : ""}>Mở ${esc(c.ten)}</a>` : ""}${c.mien ? `<span class="free">${esc(c.mien)}</span>` : ""}</div>
+            </div>
+          </article>`).join("")}</div>
+      </div>
+      <button class="arr l" type="button" aria-label="Công cụ trước">‹</button><button class="arr r" type="button" aria-label="Công cụ sau">›</button>
+      <div class="nav">${CC.map((c, i) => `<button class="dot" type="button" aria-label="Xem ${esc(c.ten)}" aria-current="${!i}"></button>`).join("")}</div>
+      <div class="bar"></div>`;
+    const track = sl.querySelector(".track"), slides = [...sl.querySelectorAll(".slide")], dots = [...sl.querySelectorAll(".dot")], bar = sl.querySelector(".bar");
+    const tinh = matchMedia("(prefers-reduced-motion: reduce)").matches, ms = (SL.giay || 5) * 1000;
+    let k = 0, hen = 0, dung = false;
+    const chay = () => {
+      clearTimeout(hen); bar.classList.remove("run"); bar.style.transitionDuration = "0s";
+      if (tinh || dung || document.hidden) return;
+      void bar.offsetWidth; bar.style.transitionDuration = ms + "ms"; bar.classList.add("run");
+      hen = setTimeout(() => toi(k + 1), ms);
+    };
+    function toi(n) {
+      k = (n + CC.length) % CC.length;
+      track.style.transform = `translateX(${-100 * k}%)`;
+      slides.forEach((s, i) => { s.setAttribute("aria-hidden", i !== k); s.querySelectorAll("a").forEach(a => a.tabIndex = i === k ? 0 : -1); });
+      dots.forEach((d, i) => d.setAttribute("aria-current", i === k));
+      chay();
+    }
+    sl.querySelector(".arr.l").onclick = () => toi(k - 1);
+    sl.querySelector(".arr.r").onclick = () => toi(k + 1);
+    dots.forEach((d, i) => d.onclick = () => toi(i));
+    sl.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") { dung = true; chay(); } });
+    sl.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") { dung = false; chay(); } });
+    sl.addEventListener("focusin", () => { dung = true; chay(); });
+    sl.addEventListener("focusout", e => { if (!sl.contains(e.relatedTarget)) { dung = false; chay(); } });
+    sl.addEventListener("keydown", e => { if (e.key === "ArrowLeft") toi(k - 1); if (e.key === "ArrowRight") toi(k + 1); });
+    document.addEventListener("visibilitychange", chay);
+    let x0 = null;   // vuốt trên điện thoại
+    sl.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, {passive: true});
+    sl.addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 40) toi(k + (dx < 0 ? 1 : -1)); });
+    chay();
+  }
 
   const nVid = S.filter(s => s.video).length;
   document.getElementById("figs").innerHTML =
@@ -435,7 +515,7 @@ html.torch #torch{display:block}
 // Đèn pin + tiếng chuột
 {
   const dim = document.getElementById("dim"), torch = document.getElementById("torch");
-  const MUC = ".mbtn,header nav>a,.drop a,.card,.newest,.chip,.btn,.blink,.pbia,#pop .x,.bk,#q,.brand,.fig,.steps li";
+  const MUC = ".mbtn,header nav>a,.drop a,.card,.newest,.chip,.btn,.blink,.pbia,#pop .x,.slider .arr,.slider .dot,.bk,#q,.brand,.fig,.steps li";
   let lit = null, mx = -100, my = -100, raf = 0;
   if (matchMedia("(pointer:fine)").matches) {
     document.documentElement.classList.add("torch");
