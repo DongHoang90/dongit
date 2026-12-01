@@ -395,9 +395,7 @@ html.torch #torch{display:block}
 
   // Khung giới thiệu sách tự hiện (cấu hình window.POPUP trong menu.js). Chỉ mở link khi người xem BẤM.
   const P = window.POPUP || {}, B = SACH[(P.sach || 1) - 1], pop = document.getElementById("pop");
-  const homNay = new Date().toISOString().slice(0, 10);
-  const daXem = () => { try { return localStorage.getItem("dh_popup") === homNay; } catch { return false; } };
-  if (P.bat && B && B.link && !daXem()) setTimeout(() => {
+  if (P.bat && B && B.link) setTimeout(() => {   // user 12-01: hiện MỖI lần vào trang
     if (document.querySelector(".mbtn[aria-expanded=true]")) return;   // người xem đang mở menu → không chen ngang
     const truoc = document.activeElement;
     pop.innerHTML = `
@@ -417,7 +415,6 @@ html.torch #torch{display:block}
       </div>`;
     pop.hidden = false;
     requestAnimationFrame(() => pop.classList.add("on"));
-    try { localStorage.setItem("dh_popup", homNay); } catch {}
     const dong = () => { pop.classList.remove("on"); setTimeout(() => { pop.hidden = true; pop.innerHTML = ""; }, 300);
                          document.removeEventListener("keydown", phim, true); if (truoc && truoc.focus) truoc.focus(); };
     const phim = e => {
