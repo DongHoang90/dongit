@@ -32,6 +32,8 @@ window.LIENHE = {
   mxh: [
     { loai: "facebook", tk: "Đông Hoàng AI LAB", mo: "Reel skill mới mỗi ngày. Nhắn tin Page để hỏi cách cài, góp ý.",
       link: "https://www.facebook.com/profile.php?id=61596949381926" },
+    { loai: "youtube", tk: "@donghoangailab", mo: "Video hướng dẫn cài và dùng skill Claude Code, xem bản đầy đủ. Đăng ký để nhận video mới.",
+      link: "https://www.youtube.com/@donghoangailab" },
     { loai: "tiktok", tk: "Đông Hoàng AI LAB", mo: "Video ngắn mẹo AI, Claude Code cho người mới. Theo dõi để không lỡ video mới.",
       link: "" }
   ]
