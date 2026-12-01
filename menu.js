@@ -25,7 +25,17 @@ window.MENU = [
 ];
 
 // LIÊN HỆ — hiện ở menu trên cùng ("Liên hệ") và cuối trang. Email này CÔNG KHAI (user 12-01).
-window.LIENHE = { email: "legendmemvn@gmail.com", loiMoi: "Hợp tác, quảng cáo, góp ý skill hay cần hỗ trợ cài đặt: gửi email cho Lab." };
+// mxh: mạng xã hội của kênh — loai "facebook" | "tiktok" (logo tự vẽ), tk (tên tài khoản), mo (1 câu mô tả), link. link: "" thì ẩn.
+window.LIENHE = {
+  email: "legendmemvn@gmail.com",
+  loiMoi: "Hợp tác, quảng cáo, góp ý skill hay cần hỗ trợ cài đặt: gửi email cho Lab.",
+  mxh: [
+    { loai: "facebook", tk: "Đông Hoàng AI LAB", mo: "Reel skill mới mỗi ngày. Nhắn tin Page để hỏi cách cài, góp ý.",
+      link: "https://www.facebook.com/profile.php?id=61596949381926" },
+    { loai: "tiktok", tk: "Đông Hoàng AI LAB", mo: "Video ngắn mẹo AI, Claude Code cho người mới. Theo dõi để không lỡ video mới.",
+      link: "" }
+  ]
+};
 
 // SLIDE NGANG ĐẦU TRANG — thay cho dòng chữ lớn (user 12-01). Tự chuyển mỗi `giay` giây, rê chuột vào thì dừng.
 // chuChim: chữ chìm phía sau. Mỗi công cụ: ten, la (1 dòng là gì), dung [3 việc làm được], mien (gói miễn phí), link, ky (chữ to trên biểu tượng), mau [2 màu].
