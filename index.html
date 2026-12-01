@@ -159,6 +159,24 @@ html.torch #torch{display:block}
 #torch.on .sw{fill:#3ef0a5}
 #torch.on .beam{opacity:.3}
 @media(prefers-reduced-motion:reduce){#dim{transition:opacity .2s}}
+/* Khung giới thiệu sách tự hiện (z 50: trên lớp tối của đèn pin, dưới đèn pin) */
+#pop{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px;background:#03021099;backdrop-filter:blur(4px);opacity:0;transition:opacity .3s}
+#pop[hidden]{display:none}
+#pop.on{opacity:1}
+#pop .box{width:min(560px,100%);max-height:calc(100dvh - 32px);overflow:auto;border-radius:20px;background:var(--panel);padding:22px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;transform:translateY(14px) scale(.97);transition:transform .35s cubic-bezier(.2,.9,.3,1.2)}
+#pop.on .box{transform:none}
+#pop .pbia{display:block;position:relative;z-index:3;align-self:start}
+#pop .pbia img{width:100%;border-radius:4px 10px 10px 4px;box-shadow:inset 6px 0 0 #0005,0 14px 30px #000a;display:block}
+#pop .pinfo{position:relative;z-index:3;display:flex;flex-direction:column;gap:8px}
+#pop small{color:var(--c3);font-weight:600}
+#pop h3{font-size:24px}
+#pop .by{font-size:13.5px;color:var(--c1)}
+#pop p{margin:0;color:var(--mute);font-size:14.5px}
+#pop .pacts{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+#pop .x{position:absolute;top:8px;right:8px;z-index:4;width:44px;height:44px;border-radius:50%;border:0;background:none;color:var(--mute);font:400 26px/1 Inter,sans-serif;cursor:pointer}
+#pop .x:hover{color:var(--ink);background:var(--panel2)}
+@media(max-width:520px){#pop .box{grid-template-columns:minmax(0,1fr);text-align:center;padding-top:30px}#pop .pbia{width:130px;margin:0 auto}#pop .pacts{justify-content:center}}
+@media(prefers-reduced-motion:reduce){#pop,#pop .box{transition:none}}
 @media(prefers-reduced-motion:reduce){.led::before,.led::after,.badge::before,.ledbar{animation:none}.card{transition:none}}
 </style>
 </head>
@@ -169,6 +187,7 @@ html.torch #torch{display:block}
     <nav id="topnav" aria-label="Menu chính"></nav>
   </div>
 </header>
+<div id="pop" hidden></div>
 <div id="dim" aria-hidden="true"></div>
 <div id="torch" aria-hidden="true">
   <div class="beam"></div>
@@ -373,13 +392,53 @@ html.torch #torch{display:block}
   const h0 = decodeURIComponent(location.hash.slice(1));
   show(S.some(s => s.id === h0) ? h0 : (top && top.id), S.some(s => s.id === h0));
   if (!S.length) grid.innerHTML = `<div class="empty">Chưa đọc được skills.js — kiểm tra file nằm cạnh index.html.</div>`;
+
+  // Khung giới thiệu sách tự hiện (cấu hình window.POPUP trong menu.js). Chỉ mở link khi người xem BẤM.
+  const P = window.POPUP || {}, B = SACH[(P.sach || 1) - 1], pop = document.getElementById("pop");
+  const homNay = new Date().toISOString().slice(0, 10);
+  const daXem = () => { try { return localStorage.getItem("dh_popup") === homNay; } catch { return false; } };
+  if (P.bat && B && B.link && !daXem()) setTimeout(() => {
+    if (document.querySelector(".mbtn[aria-expanded=true]")) return;   // người xem đang mở menu → không chen ngang
+    const truoc = document.activeElement;
+    pop.innerHTML = `
+      <div class="box led" role="dialog" aria-modal="true" aria-labelledby="ptitle">
+        <button class="x" type="button" aria-label="Đóng">×</button>
+        <a class="pbia" href="${esc(B.link)}" target="_blank" rel="sponsored noopener" aria-label="Xem sách ${esc(B.ten)}">${B.anh ? `<img src="${esc(B.anh)}" alt="Bìa sách ${esc(B.ten)}">` : cover(B, "bcover")}</a>
+        <div class="pinfo">
+          <small>${esc(P.tieuDe || "Sách Lab khuyên đọc")}</small>
+          <h3 id="ptitle">${esc(B.ten)}</h3>
+          <div class="by">${esc(by(B))}</div>
+          <p>${esc(B.tom)}</p>
+          <div class="pacts">
+            <a class="btn main" id="pxem" href="${esc(B.link)}" target="_blank" rel="sponsored noopener">Xem sách</a>
+            <button class="btn" type="button" id="psau">Để sau</button>
+          </div>
+        </div>
+      </div>`;
+    pop.hidden = false;
+    requestAnimationFrame(() => pop.classList.add("on"));
+    try { localStorage.setItem("dh_popup", homNay); } catch {}
+    const dong = () => { pop.classList.remove("on"); setTimeout(() => { pop.hidden = true; pop.innerHTML = ""; }, 300);
+                         document.removeEventListener("keydown", phim, true); if (truoc && truoc.focus) truoc.focus(); };
+    const phim = e => {
+      if (e.key === "Escape") { e.stopPropagation(); dong(); }
+      if (e.key === "Tab") {   // giữ phím Tab trong khung
+        const f = [...pop.querySelectorAll("a,button")]; const i = f.indexOf(document.activeElement);
+        if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); }
+        else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); }
+      }
+    };
+    document.addEventListener("keydown", phim, true);
+    pop.addEventListener("click", e => { if (e.target === pop || e.target.closest(".x,#psau,#pxem,.pbia")) dong(); });
+    document.getElementById("pxem").focus({preventScroll: true});
+  }, (P.giay ?? 1.5) * 1000);
 }
 </script>
 <script>
 // Đèn pin + tiếng chuột
 {
   const dim = document.getElementById("dim"), torch = document.getElementById("torch");
-  const MUC = ".mbtn,header nav>a,.drop a,.card,.newest,.chip,.btn,.blink,.bk,#q,.brand,.fig,.steps li";
+  const MUC = ".mbtn,header nav>a,.drop a,.card,.newest,.chip,.btn,.blink,.pbia,#pop .x,.bk,#q,.brand,.fig,.steps li";
   let lit = null, mx = -100, my = -100, raf = 0;
   if (matchMedia("(pointer:fine)").matches) {
     document.documentElement.classList.add("torch");

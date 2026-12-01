@@ -24,6 +24,10 @@ window.MENU = [
   }
 ];
 
+// KHUNG GIỚI THIỆU SÁCH tự hiện khi vào web (user 12-01). bat: false để tắt.
+// sach: số thứ tự cuốn trong window.SACH bên dưới (đếm từ 1). giay: hiện sau mấy giây. Mỗi người xem chỉ thấy 1 lần/ngày.
+window.POPUP = { bat: true, sach: 4, giay: 1.5, tieuDe: "Sách Lab khuyên đọc" };
+
 // SÁCH KHUYÊN ĐỌC — sách của kênh (user chọn 12-01), link Shopee tiếp thị của kênh.
 // Mỗi cuốn: ảnh img/sach/<số>.jpg (gốc ở D:\sach\claude\<số>.jpg) đi ĐÚNG với link cùng số. link: "" thì không hiện nút.
 // nam: "" thì không hiện năm. mau: 2 màu bìa tự vẽ khi không có ảnh.
