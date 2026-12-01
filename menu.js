@@ -34,8 +34,8 @@ window.LIENHE = {
       link: "https://www.facebook.com/profile.php?id=61596949381926" },
     { loai: "youtube", tk: "@donghoangailab", mo: "Video hướng dẫn cài và dùng skill Claude Code, xem bản đầy đủ. Đăng ký để nhận video mới.",
       link: "https://www.youtube.com/@donghoangailab" },
-    { loai: "tiktok", tk: "Đông Hoàng AI LAB", mo: "Video ngắn mẹo AI, Claude Code cho người mới. Theo dõi để không lỡ video mới.",
-      link: "" }
+    { loai: "tiktok", tk: "@donghoang.90", mo: "Video ngắn mẹo AI, Claude Code cho người mới. Theo dõi để không lỡ video mới.",
+      link: "https://www.tiktok.com/@donghoang.90" }
   ]
 };
 
