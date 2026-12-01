@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Đông Hoàng AI LAB Skills</title>
+<meta name="description" content="Kho skill Claude Code của kênh Đông Hoàng AI LAB: mỗi video một skill, kèm ảnh demo, link video và câu lệnh cài sẵn.">
+<link rel="icon" href="img/logo_nho.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,500;0,700;0,800;1,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion-like channel showcase, loud but ordered
+   IDEA the channel's own neon badge: dark lab screen, cyan-violet-magenta LED strips running around every frame
+   PICTURE the channel logo glowing in the hero + a real demo thumbnail on every skill card
+   COLOUR night #07061a, panel #110f2b, LED cyan #00e5ff, violet #7b5cff, magenta #ff3dd8, ink #eef0ff
+   TYPE Be Vietnam Pro 800 italic display (like the badge lettering) + Inter, JetBrains Mono for commands
+   LAYOUT laptop: logo left / title + figures + newest skill right; grid of thumbnail cards; phone: logo, title, newest, cards */
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+:root{color-scheme:dark;--bg:#07061a;--panel:#110f2b;--panel2:#18153a;--ink:#eef0ff;--mute:#a7abd0;--line:#2a2656;--c1:#00e5ff;--c2:#7b5cff;--c3:#ff3dd8;--ok:#3ef0a5;--led:conic-gradient(from var(--a),var(--c1),var(--c2),var(--c3),var(--c1))}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;background-image:radial-gradient(900px 520px at 12% -6%,#3b1d8f55,transparent 70%),radial-gradient(800px 500px at 100% 10%,#00a6c444,transparent 70%),linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:auto,auto,44px 44px,44px 44px}
+a{color:var(--c1)}
+h1,h2,h3{font-family:"Be Vietnam Pro",Inter,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0}
+code,pre{font-family:"JetBrains Mono",Consolas,monospace}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.led{position:relative;isolation:isolate}
+.led::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;background:var(--led);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 5s linear infinite;pointer-events:none;z-index:2}
+.led::after{content:"";position:absolute;inset:-3px;border-radius:inherit;background:var(--led);filter:blur(14px);opacity:.38;animation:spin 5s linear infinite;z-index:-1;pointer-events:none}
+@keyframes spin{to{--a:360deg}}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:#07061ae6;backdrop-filter:blur(10px)}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:21}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-block:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:800 18px "Be Vietnam Pro",sans-serif;color:var(--ink);text-decoration:none}
+.brand img{width:44px;height:44px;filter:drop-shadow(0 0 8px #7b5cff99)}
+header nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+header nav a,.mbtn{color:var(--ink);text-decoration:none;font:500 15px Inter,sans-serif;padding:10px 12px;min-height:44px;border-radius:999px;background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+header nav a:hover,.mbtn:hover,.mbtn[aria-expanded=true]{background:var(--panel2)}
+.mbtn::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.mbtn[aria-expanded=true]::after{transform:translateY(1px) rotate(225deg)}
+.mbtn[aria-expanded=true]{color:var(--c1)}
+.mitem{position:relative}
+.drop{position:absolute;right:0;top:calc(100% + 10px);width:min(380px,92vw);background:var(--panel);border-radius:16px;padding:10px;z-index:30;box-shadow:0 18px 40px #000a}
+.drop[hidden]{display:none}
+.drop .dh{font-size:13px;color:var(--mute);padding:4px 8px 8px}
+.drop a{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;align-items:center;padding:8px;border-radius:10px;color:var(--ink);text-decoration:none;position:relative;z-index:3}
+.drop a:hover,.drop a:focus-visible{background:var(--panel2);outline:none}
+.drop a img{width:72px;aspect-ratio:16/10;object-fit:cover;border-radius:6px}
+.drop a b{display:block;font-size:14.5px;line-height:1.3}
+.drop a small{color:var(--mute);font-size:12.5px}
+.drop .all{display:block;text-align:center;margin-top:6px;padding:10px;border-top:1px solid var(--line);border-radius:0 0 10px 10px;color:var(--c1);font-weight:600}
+.drop .book{grid-template-columns:44px minmax(0,1fr)}
+.drop .cover img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border-radius:inherit}
+.bk .btn{white-space:nowrap;padding-inline:16px}
+.cover{position:relative;overflow:hidden;width:44px;height:60px;border-radius:3px 6px 6px 3px;display:grid;place-items:end start;padding:4px;font:800 8px/1.1 "Be Vietnam Pro",sans-serif;color:#fff;box-shadow:inset 4px 0 0 #0004}
+.gnote{display:flex;align-items:center;gap:10px;margin:-6px 0 16px;color:var(--mute);font-size:15px}
+.gnote[hidden]{display:none}
+.gnote button{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer;font:inherit}
+.books{padding-block:clamp(24px,4vw,48px)}
+.books h2{font-size:clamp(26px,3vw,40px);font-style:italic}
+.books .sub{color:var(--mute);margin:8px 0 20px;max-width:44em}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:22px}
+.bk{border-radius:16px;background:var(--panel);padding:16px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px}
+.bk .blink{display:block;align-self:start;position:relative;z-index:3;border-radius:4px 10px 10px 4px;transition:transform .2s}
+.bk .blink:hover{transform:translateY(-3px) rotate(-1.5deg)}
+.bk .bcover{position:relative;z-index:3;width:96px;aspect-ratio:3/4;border-radius:4px 10px 10px 4px;padding:10px 8px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;box-shadow:inset 6px 0 0 #0005,0 10px 22px #0008;font:800 13px/1.15 "Be Vietnam Pro",sans-serif}
+.bk .bcover small{font:500 9.5px/1.2 Inter,sans-serif;opacity:.9}
+.bk .bcover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.bk .binfo{position:relative;z-index:3}
+.bk h3{font-size:18px;margin-bottom:2px}
+.bk .by{font-size:13px;color:var(--c1);margin-bottom:6px}
+.bk p{margin:0 0 8px;color:var(--mute);font-size:14px}
+.ledbar{height:3px;background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3),var(--c1));background-size:200% 100%;animation:flow 4s linear infinite;box-shadow:0 0 14px var(--c2)}
+@keyframes flow{to{background-position:200% 0}}
+.hero{padding-block:clamp(28px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,52px);align-items:center}
+.badge{position:relative;display:grid;place-items:center;aspect-ratio:1;max-width:460px;width:100%;margin:0 auto}
+.badge::before{content:"";position:absolute;inset:8%;border-radius:50%;background:var(--led);filter:blur(46px);opacity:.55;animation:spin 8s linear infinite}
+.badge img{position:relative;width:100%;height:auto;filter:drop-shadow(0 12px 30px #000c)}
+.hero h1{font-size:clamp(36px,5vw,64px);font-style:italic}
+.hero h1 span{background:linear-gradient(90deg,var(--c1),var(--c2) 55%,var(--c3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:17px;color:var(--mute);max-width:36em;margin:14px 0 22px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.fig{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.fig b{display:block;font:800 clamp(28px,3vw,40px)/1 "Be Vietnam Pro",sans-serif;color:var(--c1);text-shadow:0 0 18px #00e5ff66}
+.fig span{font-size:14px;color:var(--mute)}
+.newest{border-radius:16px;background:var(--panel);display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:16px;padding:12px;cursor:pointer;color:inherit;text-decoration:none;text-align:left;font:inherit;border:0;width:100%}
+.newest img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;display:block}
+.newest small{color:var(--c3);font-weight:600}
+.newest h3{font-size:20px;margin:4px 0 6px}
+.newest p{margin:0;color:var(--mute);font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cat{padding-block:clamp(24px,4vw,48px)}
+.cat-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.cat-head h2{font-size:clamp(28px,3vw,40px);font-style:italic}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{font:600 15px Inter,sans-serif;padding:10px 16px;min-height:44px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;cursor:pointer}
+.chip[aria-pressed=true]{background:linear-gradient(90deg,var(--c2),var(--c3));border-color:transparent;box-shadow:0 0 16px #7b5cff88}
+#q{font:16px Inter,sans-serif;padding:10px 14px;min-height:44px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);width:17em}
+#q::placeholder{color:#8a8db8}
+.chip:focus-visible,.btn:focus-visible,input:focus-visible,.card:focus-visible,.newest:focus-visible{outline:3px solid var(--c1);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:22px}
+.card{border-radius:16px;background:var(--panel);display:flex;flex-direction:column;cursor:pointer;text-align:left;font:inherit;color:inherit;border:0;padding:0;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card.led::before{animation-duration:9s;opacity:.75}.card.led::after{opacity:.16;animation-duration:9s}
+.card:hover.led::before,.card[aria-current=true].led::before{opacity:1;animation-duration:2.5s}
+.card:hover.led::after,.card[aria-current=true].led::after{opacity:.5;animation-duration:2.5s}
+.thumb{position:relative;margin:2px 2px 0;border-radius:14px 14px 0 0;overflow:hidden;background:var(--panel2)}
+.thumb img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.thumb .vid{position:absolute;left:10px;bottom:10px;background:#000c;color:#fff;font:600 13px Inter,sans-serif;padding:5px 10px;border-radius:999px;border:1px solid var(--c3)}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600}
+.tag.lab{color:var(--ok)}.tag.suutam{color:var(--c1)}
+.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
+.card h3{font-size:19px}
+.card p{margin:0;color:var(--mute);font-size:14.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.meta{margin-top:auto;display:flex;justify-content:space-between;font-size:13px;color:#8a8db8;gap:8px;flex-wrap:wrap}
+.empty{padding:32px;border:1px dashed var(--line);border-radius:14px;color:var(--mute);text-align:center}
+.detail{margin-top:28px;border-radius:18px;background:var(--panel)}
+.dwrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0;position:relative;z-index:1}
+.dimg{padding:18px}
+.dimg img{width:100%;border-radius:12px;display:block;aspect-ratio:16/10;object-fit:cover}
+.dmain{padding:20px 22px}
+.dmain h3{font-size:clamp(24px,2.6vw,32px);margin:6px 0 10px}
+.dmain>p{color:var(--mute);margin:0 0 14px}
+dl{margin:0 0 16px;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 16px;font-size:15px}
+dt{color:#8a8db8}dd{margin:0}
+dd ul{margin:0;padding-left:18px}
+.install{background:#0a0920;border:1px solid var(--line);border-radius:12px;padding:14px}
+.install h4{margin:0 0 8px;font:700 15px "Be Vietnam Pro",sans-serif;color:var(--c1)}
+.install pre{margin:0 0 12px;font-size:13.5px;white-space:pre-wrap;overflow-wrap:anywhere;color:#d9dcff}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--c2);cursor:pointer;background:transparent;color:var(--ink)}
+.btn.main{background:linear-gradient(90deg,var(--c2),var(--c3));border-color:transparent;box-shadow:0 0 18px #ff3dd855}
+.btn:hover{filter:brightness(1.15)}
+.note{font-size:14px;color:var(--mute);margin:10px 0 0}
+.steps{padding-block:clamp(24px,4vw,48px)}
+.steps ol{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.steps li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.steps li b{display:block;font:800 30px "Be Vietnam Pro",sans-serif;font-style:italic;color:var(--c3);text-shadow:0 0 14px #ff3dd866}
+.steps h2{font-size:clamp(26px,3vw,36px);font-style:italic}
+footer{padding-block:26px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer img{width:40px;height:40px;vertical-align:middle;margin-right:8px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.badge{max-width:300px}.dwrap{grid-template-columns:minmax(0,1fr)}.dimg{padding-bottom:0}}
+@media(max-width:600px){#q{width:100%}.tools{width:100%}.newest{grid-template-columns:minmax(0,1fr)}.steps ol{grid-template-columns:minmax(0,1fr)}dl{grid-template-columns:minmax(0,1fr)}dt{margin-top:6px}.badge{max-width:240px}header nav a{padding:8px}}
+/* Đèn pin: con trỏ là đèn pin tắt; rê vào mục bấm được thì đèn bật, mục đó sáng, xung quanh tối */
+html.torch,html.torch *{cursor:none!important}
+#dim{position:fixed;left:0;top:0;width:0;height:0;z-index:40;pointer-events:none;opacity:0;border-radius:18px;box-shadow:0 0 0 2px #fff6c255,0 0 26px 6px #fff6c233,0 0 0 300vmax #030210c4;transition:opacity .28s,left .2s ease-out,top .2s ease-out,width .2s ease-out,height .2s ease-out,border-radius .2s}
+#dim.on{opacity:1}
+#torch{position:fixed;left:0;top:0;z-index:60;pointer-events:none;width:64px;height:24px;transform-origin:0 12px;will-change:transform;display:none}
+html.torch #torch{display:block}
+#torch svg{display:block;overflow:visible}
+#torch .lens{fill:#4a4766;transition:fill .15s}
+#torch .sw{fill:#6b6890;transition:fill .15s}
+#torch .beam{position:absolute;right:100%;top:-18px;width:54px;height:60px;clip-path:polygon(0 0,100% 42%,100% 58%,0 100%);background:linear-gradient(to left,#fff6c2aa,#fff6c200);opacity:0;transition:opacity .15s}
+#torch.on .lens{fill:#fff6c2;filter:drop-shadow(0 0 6px #fff6c2) drop-shadow(0 0 14px #ffd75a)}
+#torch.on .sw{fill:#3ef0a5}
+#torch.on .beam{opacity:.3}
+@media(prefers-reduced-motion:reduce){#dim{transition:opacity .2s}}
+@media(prefers-reduced-motion:reduce){.led::before,.led::after,.badge::before,.ledbar{animation:none}.card{transition:none}}
+</style>
+</head>
+<body>
+<header class="pad">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="img/logo_nho.png" alt="">Đông Hoàng AI LAB</a>
+    <nav id="topnav" aria-label="Menu chính"></nav>
+  </div>
+</header>
+<div id="dim" aria-hidden="true"></div>
+<div id="torch" aria-hidden="true">
+  <div class="beam"></div>
+  <svg width="64" height="24" viewBox="0 0 64 24">
+    <path d="M3 1.5 L19 6 L19 18 L3 22.5 Z" fill="#2d2955" stroke="#a7abd0" stroke-width="1.2" stroke-linejoin="round"/>
+    <rect class="lens" x="0.5" y="1.5" width="3.5" height="21" rx="1.6"/>
+    <rect x="19" y="7" width="38" height="10" rx="3" fill="#1d1a40" stroke="#a7abd0" stroke-width="1.2"/>
+    <rect class="sw" x="30" y="4.3" width="9" height="3.4" rx="1.2"/>
+    <rect x="57" y="8.2" width="5.5" height="7.6" rx="1.6" fill="#7b5cff"/>
+  </svg>
+</div>
+<div class="ledbar" aria-hidden="true"></div>
+
+<section class="hero pad">
+  <div class="wrap">
+    <div class="badge"><img src="img/logo.png" alt="Logo Đông Hoàng AI LAB"></div>
+    <div>
+      <h1>Mỗi video <span>một skill AI</span> cài là chạy</h1>
+      <p class="lead">Kho skill Claude Code của kênh Đông Hoàng AI LAB. Xem video, bấm chép câu lệnh, dán vào Claude Code là xong.</p>
+      <div class="figs" id="figs"></div>
+      <div id="newest"></div>
+    </div>
+  </div>
+</section>
+
+<section class="cat pad" id="kho">
+  <div class="wrap">
+    <div class="cat-head">
+      <h2>Kho skill</h2>
+      <div class="tools">
+        <button class="chip" data-f="all" aria-pressed="true">Tất cả</button>
+        <button class="chip" data-f="video" aria-pressed="false">Có video</button>
+        <button class="chip" data-f="lab" aria-pressed="false">Lab làm</button>
+        <button class="chip" data-f="suutam" aria-pressed="false">Sưu tầm</button>
+        <input id="q" type="search" placeholder="Tìm: giọng đọc, video, agent…" aria-label="Tìm skill">
+      </div>
+    </div>
+    <div class="gnote" id="gnote" hidden></div>
+    <div class="grid" id="grid"></div>
+    <div id="detail"></div>
+  </div>
+</section>
+
+<section class="books pad" id="sach">
+  <div class="wrap">
+    <h2>Sách khuyên đọc</h2>
+    <p class="sub">Sách Lab chọn để dùng AI vào việc thật và làm nghề. Bấm vào bìa hoặc nút Xem sách để xem thêm. Đây là link tiếp thị Shopee: kênh nhận một khoản hoa hồng nhỏ, giá bạn mua không đổi.</p>
+    <div class="shelf" id="shelf"></div>
+  </div>
+</section>
+
+<section class="steps pad" id="cach-cai">
+  <div class="wrap">
+    <h2>Cài 1 skill trong 3 bước</h2>
+    <ol>
+      <li><b>1</b>Chọn skill, xem video hướng dẫn trên kênh hoặc mở <strong>Nguồn gốc</strong> trên GitHub.</li>
+      <li><b>2</b>Bấm <strong>Chép câu lệnh cài</strong> rồi dán vào Claude Code.</li>
+      <li><b>3</b>Claude đọc hướng dẫn của tác giả, kiểm tra phần mềm cần có và chạy thử cho bạn.</li>
+    </ol>
+  </div>
+</section>
+
+<footer class="pad" id="ve-lab">
+  <div class="wrap">
+    <div><img src="img/logo_nho.png" alt=""><b>Đông Hoàng AI LAB</b> · Skill mới lên web ngay khi video lên kênh.</div>
+    <div>Skill sưu tầm thuộc về tác giả gốc, Lab chỉ dẫn link và hướng dẫn cài.</div>
+  </div>
+</footer>
+
+<script src="skills.js"></script>
+<script src="menu.js"></script>
+<script>
+{
+  const S = Array.isArray(window.SKILLS) ? window.SKILLS : [];
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+  const LOAI = {lab: "Lab làm", suutam: "Sưu tầm"};
+  const fmt = d => { const [y, m, n] = String(d).split("-"); return n ? `${n}/${m}/${y}` : esc(d); };
+  const img = s => s.anh ? `<img src="${esc(s.anh)}" alt="Ảnh demo ${esc(s.ten)}" loading="lazy">` : `<img src="img/logo.png" alt="" style="object-fit:contain;padding:18px">`;
+  const grid = document.getElementById("grid"), detail = document.getElementById("detail"), q = document.getElementById("q");
+  let filt = "all", cur = "", grp = -1;
+  const MENU = Array.isArray(window.MENU) ? window.MENU : [], SACH = Array.isArray(window.SACH) ? window.SACH : [];
+  const inGroup = (g, s) => (g.skill || []).includes(s.id) || (g.nhom || []).includes(s.nhom);
+  const members = g => [...(g.skill || []).map(id => S.find(s => s.id === id)).filter(Boolean),
+                        ...S.filter(s => !(g.skill || []).includes(s.id) && (g.nhom || []).includes(s.nhom))];
+  const by = b => [b.tacGia, b.nam].filter(Boolean).join(" · ");
+  const cover = (b, cls) => b.anh ? `<span class="${cls}"><img src="${esc(b.anh)}" alt=""></span>`
+    : `<span class="${cls}" style="background:linear-gradient(150deg,${esc((b.mau || [])[0] || "#7b5cff")},${esc((b.mau || [])[1] || "#ff3dd8")})">${cls === "cover" ? "" : `<small>${esc(b.tacGia)}</small>`}${esc(b.ten)}</span>`;
+
+  // Menu trên cùng: mỗi nhóm skill + sách xổ xuống khi bấm
+  const nav = document.getElementById("topnav");
+  nav.innerHTML = MENU.map((g, i) => `
+    <div class="mitem"><button class="mbtn" aria-expanded="false" aria-controls="dd${i}">${esc(g.ten)}</button>
+      <div class="drop led" id="dd${i}" hidden><div class="dh">${esc(g.mo || "")}</div>
+        ${members(g).map(s => `<a href="#${esc(s.id)}" data-open="${esc(s.id)}">${s.anh ? `<img src="${esc(s.anh)}" alt="">` : `<img src="img/logo_nho.png" alt="">`}<span><b>${esc(s.ten)}</b><small>${s.video ? "▶ có video · " : ""}${esc(s.tacGia)}</small></span></a>`).join("") || `<div class="dh">Chưa có skill trong nhóm này.</div>`}
+        <a class="all" href="#kho" data-group="${i}">Xem cả nhóm ${esc(g.ten)}</a>
+      </div></div>`).join("") + `
+    <div class="mitem"><button class="mbtn" aria-expanded="false" aria-controls="ddsach">Sách khuyên đọc</button>
+      <div class="drop led" id="ddsach" hidden><div class="dh">Bấm vào sách để xem thêm</div>
+        ${SACH.map((b, i) => `<a class="book" ${b.link ? `href="${esc(b.link)}" target="_blank" rel="sponsored noopener"` : `href="#sach"`} data-book="${i}">${cover(b, "cover")}<span><b>${esc(b.ten)}</b><small>${esc(by(b))}</small></span></a>`).join("")}
+        <a class="all" href="#sach">Xem kệ sách</a>
+      </div></div>
+    <a href="#cach-cai">Cách cài</a>`;
+  const closeAll = except => nav.querySelectorAll(".mbtn").forEach(b => { if (b !== except) { b.setAttribute("aria-expanded", "false"); document.getElementById(b.getAttribute("aria-controls")).hidden = true; } });
+  nav.addEventListener("click", e => {
+    const b = e.target.closest(".mbtn");
+    if (b) { const open = b.getAttribute("aria-expanded") !== "true"; closeAll(b); b.setAttribute("aria-expanded", open); document.getElementById(b.getAttribute("aria-controls")).hidden = !open; return; }
+    const a = e.target.closest("a"); if (!a) return;
+    closeAll();
+    if (a.dataset.open) { e.preventDefault(); grp = -1; open(a.dataset.open); }
+    if (a.dataset.group) { e.preventDefault(); grp = +a.dataset.group; filt = "all"; document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.f === "all")); list(); document.getElementById("kho").scrollIntoView({behavior: "smooth"}); }
+  });
+  document.addEventListener("click", e => { if (!e.target.closest(".mitem")) closeAll(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeAll(); });
+
+  document.getElementById("shelf").innerHTML = SACH.map(b => `
+    <article class="bk led">${b.link ? `<a class="blink" href="${esc(b.link)}" target="_blank" rel="sponsored noopener" aria-label="Xem sách ${esc(b.ten)}">${cover(b, "bcover")}</a>` : cover(b, "bcover")}
+      <div class="binfo"><h3>${esc(b.ten)}</h3><div class="by">${esc(by(b))}</div>
+      <p><b>${esc(b.phu || "")}</b>${b.phu ? ". " : ""}${esc(b.tom)}</p>
+      ${b.link ? `<a class="btn main" href="${esc(b.link)}" target="_blank" rel="sponsored noopener">Xem sách</a>` : ""}</div>
+    </article>`).join("");
+
+  const nVid = S.filter(s => s.video).length;
+  document.getElementById("figs").innerHTML =
+    `<div class="fig"><b>${S.length}</b><span>skill</span></div><div class="fig"><b>${nVid}</b><span>có video</span></div><div class="fig"><b>${S.filter(s => s.loai === "lab").length}</b><span>Lab tự làm</span></div>`;
+  const top = S.find(s => s.video) || S[0];
+  if (top) document.getElementById("newest").innerHTML = `
+    <button class="newest led" data-id="${esc(top.id)}">${img(top)}
+      <span><small>Mới trên kênh${top.soVideo ? " · video " + esc(top.soVideo) : ""}</small><h3>${esc(top.ten)}</h3><p>${esc(top.tom)}</p></span>
+    </button>`;
+
+  function list() {
+    const k = q.value.trim().toLowerCase();
+    const gn = document.getElementById("gnote");
+    gn.hidden = grp < 0;
+    if (grp >= 0) { gn.innerHTML = `Đang xem nhóm <b>${esc(MENU[grp].ten)}</b> <button type="button" id="gclear">Bỏ lọc ✕</button>`; document.getElementById("gclear").onclick = () => { grp = -1; list(); }; }
+    const rows = S.filter(s => (grp < 0 || inGroup(MENU[grp], s)) && (filt === "all" || (filt === "video" ? !!s.video : s.loai === filt)) &&
+      (!k || [s.ten, s.tom, s.nhom, s.dungKhi, s.tacGia].join(" ").toLowerCase().includes(k)));
+    grid.innerHTML = rows.length ? rows.map(s => `
+      <button class="card led" data-id="${esc(s.id)}" aria-current="${s.id === cur}">
+        <span class="thumb">${img(s)}${s.video ? `<span class="vid">▶ Video${s.soVideo ? " " + esc(s.soVideo) : ""}</span>` : ""}</span>
+        <span class="body">
+          <span class="tag ${esc(s.loai)}">${esc(LOAI[s.loai] || s.loai)} · ${esc(s.nhom)}</span>
+          <h3>${esc(s.ten)}</h3>
+          <p>${esc(s.tom)}</p>
+          <span class="meta"><span>${esc(s.tacGia)}</span><span>${fmt(s.ngay)}</span></span>
+        </span>
+      </button>`).join("") : `<div class="empty">Không có skill khớp “${esc(q.value)}”.</div>`;
+  }
+
+  function show(id, scroll) {
+    const s = S.find(x => x.id === id);
+    cur = s ? s.id : "";
+    list();
+    if (!s) { detail.innerHTML = ""; return; }
+    const acts = [
+      s.video ? `<a class="btn main" href="${esc(s.video)}" target="_blank" rel="noopener">▶ Xem video hướng dẫn</a>` : "",
+      s.file ? `<a class="btn${s.video ? "" : " main"}" href="${esc(s.file)}" download>Tải skill</a>` : "",
+      s.nguon ? `<a class="btn" href="${esc(s.nguon)}" target="_blank" rel="noopener">Nguồn gốc</a>` : ""
+    ].join("");
+    detail.innerHTML = `
+      <article class="detail led" aria-live="polite"><div class="dwrap">
+        <div class="dimg">${img(s)}</div>
+        <div class="dmain">
+          <span class="tag ${esc(s.loai)}">${esc(LOAI[s.loai] || s.loai)} · ${esc(s.nhom)}</span>
+          <h3>${esc(s.ten)}</h3>
+          <p>${esc(s.tom)}</p>
+          <div class="acts">${acts}</div>
+          <dl>
+            <dt>Dùng khi</dt><dd>${esc(s.dungKhi)}</dd>
+            <dt>Cần có</dt><dd><ul>${(s.can || []).map(c => `<li>${esc(c)}</li>`).join("")}</ul></dd>
+            ${s.lenh ? `<dt>Gọi bằng</dt><dd><code>${esc(s.lenh)}</code></dd>` : ""}
+            <dt>Tác giả</dt><dd>${esc(s.tacGia)}</dd>
+            <dt>Giấy phép</dt><dd>${esc(s.giayPhep)}</dd>
+            <dt>Lên web</dt><dd>${fmt(s.ngay)}</dd>
+          </dl>
+          <div class="install">
+            <h4>Câu lệnh cài, dán vào Claude Code</h4>
+            <pre id="cmd">${esc(s.caiDat)}</pre>
+            <button class="btn main" id="copy" type="button">Chép câu lệnh cài</button>
+            <p class="note" id="copied">${s.loai === "suutam" ? "Skill của người khác: luôn để Claude đọc code cài đặt trước khi chạy." : "Bản đóng gói của Lab, đã thử trên Windows."}</p>
+          </div>
+        </div>
+      </div></article>`;
+    document.getElementById("copy").onclick = async () => {
+      const n = document.getElementById("copied");
+      try { await navigator.clipboard.writeText(s.caiDat); n.textContent = "Đã chép. Dán vào Claude Code rồi Enter."; }
+      catch { const r = document.createRange(); r.selectNodeContents(document.getElementById("cmd")); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); n.textContent = "Không chép tự động được, câu lệnh đã được bôi đen: bấm Ctrl+C."; }
+    };
+    if (scroll) detail.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
+  }
+
+  const open = id => { history.replaceState(null, "", "#" + id); show(id, true); };
+  grid.addEventListener("click", e => { const c = e.target.closest(".card"); if (c) open(c.dataset.id); });
+  document.getElementById("newest").addEventListener("click", e => { const c = e.target.closest(".newest"); if (c) open(c.dataset.id); });
+  document.querySelectorAll(".chip").forEach(b => b.onclick = () => {
+    filt = b.dataset.f;
+    document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b));
+    list();
+  });
+  q.addEventListener("input", list);
+  addEventListener("hashchange", () => { const h = decodeURIComponent(location.hash.slice(1)); if (S.some(s => s.id === h)) show(h, true); });
+  const h0 = decodeURIComponent(location.hash.slice(1));
+  show(S.some(s => s.id === h0) ? h0 : (top && top.id), S.some(s => s.id === h0));
+  if (!S.length) grid.innerHTML = `<div class="empty">Chưa đọc được skills.js — kiểm tra file nằm cạnh index.html.</div>`;
+}
+</script>
+<script>
+// Đèn pin + tiếng chuột
+{
+  const dim = document.getElementById("dim"), torch = document.getElementById("torch");
+  const MUC = ".mbtn,header nav>a,.drop a,.card,.newest,.chip,.btn,.blink,.bk,#q,.brand,.fig,.steps li";
+  let lit = null, mx = -100, my = -100, raf = 0;
+  if (matchMedia("(pointer:fine)").matches) {
+    document.documentElement.classList.add("torch");
+    const ve = () => {
+      raf = 0;
+      torch.style.transform = `translate(${mx}px,${my - 12}px) rotate(45deg)`;
+      if (lit && !lit.isConnected) bat(null);
+      if (!lit) return;
+      const r = lit.getBoundingClientRect(), p = 8, br = parseFloat(getComputedStyle(lit).borderTopLeftRadius) || 0;
+      Object.assign(dim.style, {left: r.left - p + "px", top: r.top - p + "px", width: r.width + 2 * p + "px",
+        height: r.height + 2 * p + "px", borderRadius: Math.min(br + p, (r.height + 2 * p) / 2) + "px"});
+    };
+    const hen = () => { if (!raf) raf = requestAnimationFrame(ve); };
+    function bat(el) {
+      if (el === lit) return;
+      const moi = el && !lit;
+      lit = el;
+      if (moi) { dim.style.transition = "opacity .28s"; raf = 0; ve(); void dim.offsetWidth; dim.style.transition = ""; }
+      if (el && window.__tich) window.__tich();
+      torch.classList.toggle("on", !!el);
+      dim.classList.toggle("on", !!el);
+      hen();
+    }
+    addEventListener("pointermove", e => { mx = e.clientX; my = e.clientY; bat(e.target.closest ? e.target.closest(MUC) : null); hen(); }, {passive: true});
+    addEventListener("scroll", hen, {passive: true});
+    addEventListener("resize", hen);
+    document.addEventListener("pointerleave", () => { bat(null); mx = my = -100; hen(); });
+    document.addEventListener("click", () => setTimeout(() => { const el = document.elementFromPoint(mx, my); bat(el && el.closest(MUC)); hen(); }, 30));
+  }
+
+  // Tiếng chuột: "tích" nhẹ khi đèn soi vào mục mới, "cạch" khi bấm. Tự tạo bằng Web Audio, không cần file.
+  // Trình duyệt chỉ cho phát tiếng sau lần bấm/gõ phím đầu tiên, nên tiếng rê chuột có từ sau cú bấm đầu.
+  let ac = null, lan = 0;
+  const am = () => {
+    if (!ac) { const C = window.AudioContext || window.webkitAudioContext; if (!C) return null; ac = new C(); }
+    if (ac.state === "suspended") ac.resume();
+    return ac;
+  };
+  const tieng = (tan, to, dai, tre = 0) => {
+    const c = ac; if (!c || c.state !== "running") return;
+    const t = c.currentTime + tre, n = Math.ceil(c.sampleRate * dai);
+    const buf = c.createBuffer(1, n, c.sampleRate), d = buf.getChannelData(0);
+    for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 4);
+    const src = c.createBufferSource(), loc = c.createBiquadFilter(), g = c.createGain();
+    src.buffer = buf; loc.type = "bandpass"; loc.frequency.value = tan; loc.Q.value = 2.5;
+    g.gain.setValueAtTime(to, t); g.gain.exponentialRampToValueAtTime(0.0001, t + dai);
+    src.connect(loc).connect(g).connect(c.destination); src.start(t);
+  };
+  window.__tich = () => { const now = performance.now(); if (now - lan < 45) return; lan = now; tieng(4200, 0.18, 0.018); };
+  const cach = () => { tieng(2600, 0.5, 0.022); tieng(1500, 0.35, 0.03, 0.045); };
+  addEventListener("pointerdown", e => { am(); if (e.target.closest && e.target.closest(MUC)) cach(); }, true);
+  addEventListener("keydown", e => { am(); if ((e.key === "Enter" || e.key === " ") && document.activeElement && document.activeElement.matches(MUC)) cach(); }, true);
+}
+</script>
+</body>
+</html>
