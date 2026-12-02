@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "ai-auto-generate-video",
+  "ten": "AI auto generate video",
+  "loai": "suutam",
+  "nhom": "Giọng nói",
+  "ngay": "2026-12-02",
+  "tom": "Muốn mỗi ngày một video ngắn mà ngại dựng? Dự án mã nguồn mở này biến một bài báo thành video dọc hoàn chỉnh: gõ một lệnh trong Claude Code kèm link bài, Claude tự viết kịch bản, chạy giọng đọc, hiệu ứng âm thanh và hình động.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/huytranvan2010/AI-auto-generate-video, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "huytranvan2010",
+  "nguon": "https://github.com/huytranvan2010/AI-auto-generate-video",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/2121882551785287",
+  "soVideo": 13,
+  "anh": "img/ai-auto-generate-video.jpg"
+ },
+ {
   "id": "cit-voice-studio",
   "ten": "CIT Voice Studio — giọng đọc tiếng Việt",
   "loai": "suutam",
