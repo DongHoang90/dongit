@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "claude-code-game-studios",
+  "ten": "Claude Code Game Studios",
+  "loai": "suutam",
+  "nhom": "Lập trình",
+  "ngay": "2026-12-02",
+  "tom": "Ối dời ơi, chưa ai chỉ bạn cách làm game bằng AI à? Claude Code Game Studios (hơn 40.000 sao GitHub, mã nguồn mở): tả trò chơi bằng một câu, AI hỏi lại vài câu, viết trang mô tả rồi dựng bản game chơi ngay trên trình duyệt, tự chơi thử và chụp màn hình soát lỗi.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/Donchitos/Claude-Code-Game-Studios, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "Donchitos",
+  "nguon": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/1170472319304265",
+  "soVideo": 22,
+  "anh": "img/claude-code-game-studios.jpg"
+ },
+ {
   "id": "stickman-video-director",
   "ten": "Stickman Video Director",
   "loai": "suutam",
