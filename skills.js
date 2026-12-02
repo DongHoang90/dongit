@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "stickman-video-director",
+  "ten": "Stickman Video Director",
+  "loai": "suutam",
+  "nhom": "Làm video",
+  "ngay": "2026-12-02",
+  "tom": "Làm kênh không lộ mặt mà không biết vẽ? Stickman Video Director (9.200 sao GitHub) là bộ kỹ năng cho AI agent như Claude Code hay Codex: nhắn một câu là ra cả video hoạt hình người que, 14 phong cách từ hang động tiền sử đến samurai thời Edo, còn gợi ý luôn ảnh bìa và tiêu đề.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/kaomei/stickman-video-director, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "kaomei",
+  "nguon": "https://github.com/kaomei/stickman-video-director",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/2581054625724166",
+  "soVideo": 15,
+  "anh": "img/stickman-video-director.jpg"
+ },
+ {
   "id": "ai-auto-generate-video",
   "ten": "AI auto generate video",
   "loai": "suutam",
