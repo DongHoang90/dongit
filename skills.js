@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "remotion-cuongit-template",
+  "ten": "Remotion Cuongit Template",
+  "loai": "suutam",
+  "nhom": "Làm video",
+  "ngay": "2026-12-03",
+  "tom": "Làm video giải thích mà vẫn tự thu âm, dựng từng cảnh? Remotion Short Video Skills của Cường IT: 4 skill cho AI agent (Claude Code, Codex, Antigravity) để giải thích chủ đề, giới thiệu repo, so sánh hai lựa chọn, biến bài viết thành video dọc 9:16.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/Cuongyd196/remotion-cuongit-template, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "Cuongyd196",
+  "nguon": "https://github.com/Cuongyd196/remotion-cuongit-template",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/2074412010612788",
+  "soVideo": 24,
+  "anh": "img/remotion-cuongit-template.jpg"
+ },
+ {
   "id": "claude-code-game-studios",
   "ten": "Claude Code Game Studios",
   "loai": "suutam",
