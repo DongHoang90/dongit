@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "skills",
+  "ten": "Skills",
+  "loai": "suutam",
+  "nhom": "Claude Code",
+  "ngay": "2026-12-03",
+  "tom": "Lần nào dùng Claude cũng gõ lại cả đoạn yêu cầu dài? Nạp skill một lần là xong, 5 bước: hiểu skill là thư mục có tệp SKILL.md; bật tạo và chỉnh sửa tệp trong cài đặt; tải skill từ kho chính thức anthropics/skills; nén zip đúng cấu trúc rồi tải lên mục Skills; bật công tắc và nhắn như bình thường.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/anthropics/skills, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "anthropics",
+  "nguon": "https://github.com/anthropics/skills",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/1144026018542654",
+  "soVideo": 25,
+  "anh": "img/skills.jpg"
+ },
+ {
   "id": "remotion-cuongit-template",
   "ten": "Remotion Cuongit Template",
   "loai": "suutam",
