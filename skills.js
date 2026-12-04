@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "humanizer",
+  "ten": "Humanizer",
+  "loai": "suutam",
+  "nhom": "Claude Code",
+  "ngay": "2026-12-04",
+  "tom": "Viết bằng AI mà ai đọc cũng biết là AI? Humanizer (gần 76.000 sao GitHub, MIT) soát 26 dấu hiệu văn AI theo hướng dẫn của Wikipedia, như kiểu 'không chỉ là X mà là Y' hay câu chốt nghe sâu mà rỗng.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/blader/humanizer, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "blader",
+  "nguon": "https://github.com/blader/humanizer",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/2623027298205401",
+  "soVideo": 34,
+  "anh": "img/humanizer.jpg"
+ },
+ {
   "id": "spec-kit",
   "ten": "Spec Kit",
   "loai": "suutam",
