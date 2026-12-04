@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "academic-pptx-skill",
+  "ten": "Academic Pptx Skill",
+  "loai": "suutam",
+  "nhom": "Trình bày",
+  "ngay": "2026-12-04",
+  "tom": "Nhờ Claude làm slide bảo vệ luận văn mà ra toàn hình màu mè, tiêu đề chung chung? Academic PPTX Skill (hơn 1.700 sao GitHub, miễn phí): mỗi tiêu đề là một câu kết luận, cả bộ slide theo một mạch lập luận, mỗi slide kết quả một biểu đồ, có trích dẫn nguồn, kết thúc bằng slide kết luận.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/Gabberflast/academic-pptx-skill, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "Gabberflast",
+  "nguon": "https://github.com/Gabberflast/academic-pptx-skill",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/1171712745204660",
+  "soVideo": 29,
+  "anh": "img/academic-pptx-skill.jpg"
+ },
+ {
   "id": "skills",
   "ten": "Skills",
   "loai": "suutam",
