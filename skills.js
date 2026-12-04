@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "spec-kit",
+  "ten": "Spec Kit",
+  "loai": "suutam",
+  "nhom": "Lập trình",
+  "ngay": "2026-12-04",
+  "tom": "Bảo AI thêm tính năng mà nó sửa chỗ này hỏng chỗ kia? Spec Kit của chính GitHub (hơn 150.000 sao, MIT) bắt AI hiểu rõ bạn muốn gì trước khi code: constitution → specify → clarify → plan → checklist → tasks → analyze, 7 bước chưa có dòng code nào, rồi mới implement và converge (tự so lại với đặc tả).",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/github/spec-kit, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "github",
+  "nguon": "https://github.com/github/spec-kit",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/29825842247101993",
+  "soVideo": 32,
+  "anh": "img/spec-kit.jpg"
+ },
+ {
   "id": "andrej-karpathy-skills",
   "ten": "Andrej Karpathy Skills",
   "loai": "suutam",
