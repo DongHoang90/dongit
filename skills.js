@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "andrej-karpathy-skills",
+  "ten": "Andrej Karpathy Skills",
+  "loai": "suutam",
+  "nhom": "Lập trình",
+  "ngay": "2026-12-04",
+  "tom": "AI sửa code lung tung, đụng cả chỗ không nhờ? Một file CLAUDE.md viết theo những lỗi Andrej Karpathy hay phàn nàn (gần 240.000 sao GitHub), 4 nguyên tắc: nghĩ trước khi code, đơn giản trước, sửa đúng chỗ, làm theo tiêu chí kiểm tra.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/multica-ai/andrej-karpathy-skills, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "multica-ai",
+  "nguon": "https://github.com/multica-ai/andrej-karpathy-skills",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/975989455345065",
+  "soVideo": 31,
+  "anh": "img/andrej-karpathy-skills.jpg"
+ },
+ {
   "id": "academic-pptx-skill",
   "ten": "Academic Pptx Skill",
   "loai": "suutam",
