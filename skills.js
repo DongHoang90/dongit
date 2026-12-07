@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "founder-skill",
+  "ten": "Founder Skill",
+  "loai": "suutam",
+  "nhom": "Claude Code",
+  "ngay": "2026-12-07",
+  "tom": "Đừng vội bỏ tiền khi ý tưởng kinh doanh chưa thử với khách nào! Founder Skill (miễn phí, MIT) gồm 11 skill như cả đội khởi nghiệp trong Claude: hội đồng chấm ý tưởng theo sách của Hormozi, Peter Thiel và tiểu sử Steve Jobs, soi đối thủ, giám đốc tài chính tính lãi thật, và hội đồng người mua dựng 100 khách ảo, mỗi người có thu nhập, thói quen, lý do từ chối riêng.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/Jakeschincariol/founder-skill, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "Jakeschincariol",
+  "nguon": "https://github.com/Jakeschincariol/founder-skill",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/1149789301303119",
+  "soVideo": 39,
+  "anh": "img/founder-skill.jpg"
+ },
+ {
   "id": "claude-seo",
   "ten": "Claude Seo",
   "loai": "suutam",
