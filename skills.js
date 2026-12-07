@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "liteparse",
+  "ten": "Liteparse",
+  "loai": "suutam",
+  "nhom": "Trình bày",
+  "ngay": "2026-12-07",
+  "tom": "Không cần card đồ hoạ, chỉ 1 nhân CPU: OCRia-nano-1 của LlamaIndex (8,1 triệu tham số, mở trọng số) đọc một trang PDF trung bình 426 ms. Thả hoá đơn, hợp đồng, bản scan vào là ra Markdown/JSON, bảng và bố cục đúng chỗ; theo LlamaIndex chính xác hơn Tesseract về bảng/bố cục mà nhanh gấp 2–5 lần.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/run-llama/liteparse, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "run-llama",
+  "nguon": "https://github.com/run-llama/liteparse",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/2177316362919006",
+  "soVideo": 50,
+  "anh": "img/liteparse.jpg"
+ },
+ {
   "id": "hyperframes",
   "ten": "Hyperframes",
   "loai": "suutam",
