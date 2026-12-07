@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "claude-seo",
+  "ten": "Claude Seo",
+  "loai": "suutam",
+  "nhom": "Lập trình",
+  "ngay": "2026-12-07",
+  "tom": "Web không lên nổi Google mà vẫn tự mò từng lỗi SEO? Claude SEO (34.000 sao GitHub, MIT) là cả đội SEO trong Claude Code: 20 agent chuyên trách (kỹ thuật, nội dung, schema, tìm kiếm bằng AI…), nhận ra loại trang rồi cho tới 18 agent soát song song, 10–15 phút ra kế hoạch sửa lỗi xếp theo mức quan trọng, mỗi gợi ý có cách kiểm tra.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/AgriciDaniel/claude-seo, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "AgriciDaniel",
+  "nguon": "https://github.com/AgriciDaniel/claude-seo",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/1655068129495941",
+  "soVideo": 38,
+  "anh": "img/claude-seo.jpg"
+ },
+ {
   "id": "text-to-cad",
   "ten": "Text To Cad",
   "loai": "suutam",
