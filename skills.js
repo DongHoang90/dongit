@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "text-to-cad",
+  "ten": "Text To Cad",
+  "loai": "suutam",
+  "nhom": "Trình bày",
+  "ngay": "2026-12-05",
+  "tom": "Nói một câu 'thiết kế giúp tôi vỏ hộp cho bo mạch' mà AI dựng luôn mô hình 3D đem đi in? text-to-cad (gần 28.000 sao GitHub) là bộ plugin cho Claude Code, Codex, Cursor, Gemini CLI và hơn 20 app agent khác: viết mô hình bằng Python (build123d), xuất STEP/STL/3MF, làm bo mạch KiCad, kiểm tra chịu lực, bản vẽ kỹ thuật PDF, kiểm tra gia công.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/earthtojake/text-to-cad, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "earthtojake",
+  "nguon": "https://github.com/earthtojake/text-to-cad",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "",
+  "soVideo": 36,
+  "anh": "img/text-to-cad.jpg"
+ },
+ {
   "id": "humanizer",
   "ten": "Humanizer",
   "loai": "suutam",
@@ -435,7 +457,8 @@ window.SKILLS = [
   "tacGia": "Graphify-Labs",
   "nguon": "https://github.com/Graphify-Labs/graphify",
   "giayPhep": "Theo tác giả",
-  "video": "",
-  "anh": "img/graphify.jpg"
+  "video": "https://www.facebook.com/reel/1617168787074649",
+  "anh": "img/graphify.jpg",
+  "soVideo": 37
  }
 ];
