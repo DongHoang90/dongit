@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "learnhouse",
+  "ten": "Learnhouse",
+  "loai": "suutam",
+  "nhom": "Làm video",
+  "ngay": "2026-12-09",
+  "tom": "Tự dựng trường học online của riêng bạn, không trả phí nền tảng: LearnHouse (mã nguồn mở, hơn 2.500 sao GitHub). Cài bằng Docker, soạn bài như viết tài liệu (gõ / để chèn video, công thức, thẻ ghi nhớ, câu đố), bài code tự chấm hơn 30 ngôn ngữ, AI lập dàn bài và trợ giảng trả lời theo nội dung khoá học (Gemini hoặc Ollama).",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/learnhouse/learnhouse, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "learnhouse",
+  "nguon": "https://github.com/learnhouse/learnhouse",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/1734555358285305",
+  "soVideo": 42,
+  "anh": "img/learnhouse.jpg"
+ },
+ {
   "id": "liteparse",
   "ten": "Liteparse",
   "loai": "suutam",
