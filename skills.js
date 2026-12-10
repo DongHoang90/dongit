@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "rea-video",
+  "ten": "Rea Video",
+  "loai": "suutam",
+  "nhom": "Làm video",
+  "ngay": "2026-12-10",
+  "tom": "AI giờ mổ xẻ được cả video viral, từng cảnh một: rea-video (hơn 17.000 sao GitHub, Apache 2.0) chạy trong Claude Code/Codex, cho biết mỗi cảnh quay thật, làm bằng AI hay dựng bằng code, rồi chỉ cách làm lại phiên bản của riêng bạn. Tác giả không phát hành token nào – cẩn thận lừa đảo.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/JuneYaooo/rea-video, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "JuneYaooo",
+  "nguon": "https://github.com/JuneYaooo/rea-video",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/1138633092340167",
+  "soVideo": 49,
+  "anh": "img/rea-video.jpg"
+ },
+ {
   "id": "learnhouse",
   "ten": "Learnhouse",
   "loai": "suutam",
