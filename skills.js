@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "techo5",
+  "ten": "Techo5",
+  "loai": "suutam",
+  "nhom": "Giọng nói",
+  "ngay": "2026-12-13",
+  "tom": "Chiếc Echo Show 5 cũ nằm góc tủ có thể sống lại, không cần Alexa: TECHO5 – phần mềm mã nguồn mở (MIT) 1.059 sao trên GitHub (sao kiểm 11/12/2026) – thay Fire OS bằng Alpine Linux. Giọng nói chỉ tới Home Assistant trong nhà, 2 từ đánh thức cho 2 trợ lý, màn hình đồng hồ/thời tiết/ảnh/bảng điều khiển, camera, đài, báo thức bình minh vẫn reo khi Home Assistant sập, cập nhật lỗi tự quay về bản cũ.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/HuskerMinion/techo5, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "HuskerMinion",
+  "nguon": "https://github.com/HuskerMinion/techo5",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/1015206621646223",
+  "soVideo": 67,
+  "anh": "img/techo5.jpg"
+ },
+ {
   "id": "rea-video",
   "ten": "Rea Video",
   "loai": "suutam",
