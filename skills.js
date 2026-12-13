@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "toonflow-app",
+  "ten": "Toonflow app",
+  "loai": "suutam",
+  "nhom": "Làm video",
+  "ngay": "2026-12-13",
+  "tom": "Tự làm phim ngắn dọc bằng AI với Toonflow: mã nguồn mở, giấy phép MIT, 24,2k sao GitHub (sao kiểm 11/12/2026). Ý tưởng → kịch bản, chia tập, phân cảnh → dán kịch bản là dựng cảnh 3D, xếp vị trí diễn viên; thị trấn sông nước hơn 1.500 vật thể, đổi thời tiết 1 cú nhấp → video theo từng cảnh quay.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/HBAI-Ltd/Toonflow-app, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "HBAI-Ltd",
+  "nguon": "https://github.com/HBAI-Ltd/Toonflow-app",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/4272087376432187",
+  "soVideo": 68,
+  "anh": "img/toonflow-app.jpg"
+ },
+ {
   "id": "techo5",
   "ten": "Techo5",
   "loai": "suutam",
