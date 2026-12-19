@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "openjarvis",
+  "ten": "OpenJarvis",
+  "loai": "suutam",
+  "nhom": "Giọng nói",
+  "ngay": "2026-12-19",
+  "tom": "Tự dựng trợ lý Jarvis bằng OpenJarvis — dự án mã nguồn mở của lab Stanford (22k sao kiểm 15/12/2026, Apache-2.0), chạy mô hình ngay trên máy, cloud chỉ là tuỳ chọn. Cài bằng Claude Code hoặc lệnh 1 dòng trong README; giọng nói ElevenLabs (cần API key) hoặc Kokoro chạy local miễn phí; nối Gmail, Telegram, WhatsApp, bản tin sáng tóm tắt email đọc thành tiếng.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/open-jarvis/OpenJarvis, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "open-jarvis",
+  "nguon": "https://github.com/open-jarvis/OpenJarvis",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "",
+  "soVideo": 80,
+  "anh": "img/openjarvis.jpg"
+ },
+ {
   "id": "toonflow-app",
   "ten": "Toonflow app",
   "loai": "suutam",
