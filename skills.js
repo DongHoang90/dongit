@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "storytold",
+  "ten": "Storytold",
+  "loai": "suutam",
+  "nhom": "Claude Code",
+  "ngay": "2026-12-22",
+  "tom": "PhotoCraft: phần mềm chỉnh ảnh mã nguồn mở, miễn phí, viết bằng Rust, mở được file PSD còn đủ lớp. • 85.263 sao GitHub (sao kiểm 20/12/2026), giấy phép MIT hoặc Apache-2.0\n• Theo README dự án: mở rồi lưu lại giữ nguyên hình 307/309 file PSD thử\n• Có bản Windows, macOS, Linux, dùng được khi không có mạng, có máy chủ MCP cho trợ lý AI\n• Lưu ý: mới là bản alpha, còn lỗi, nhóm làm nói rõ chưa thay được Photoshop cho công việc chuyên nghiệp.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/repos/storytold, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "repos",
+  "nguon": "https://github.com/repos/storytold",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/2136736443695935",
+  "soVideo": 104,
+  "anh": "img/storytold.jpg"
+ },
+ {
   "id": "openjarvis",
   "ten": "OpenJarvis",
   "loai": "suutam",
