@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "rscode",
+  "ten": "Rscode",
+  "loai": "suutam",
+  "nhom": "Lập trình",
+  "ngay": "2026-12-24",
+  "tom": "VS Code viết lại bằng Rust? RSCode (Apache-2.0, hơn 14 nghìn sao GitHub, sao kiểm 21/12/2026) viết lại giao diện và trình soạn thảo của VS Code 1.151.0 bằng Rust, bỏ lớp vỏ Electron; tiện ích từ Open VSX vẫn chạy.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/rokartur/rscode, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "rokartur",
+  "nguon": "https://github.com/rokartur/rscode",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/1878095686767997",
+  "soVideo": 112,
+  "anh": "img/rscode.jpg"
+ },
+ {
   "id": "fast-anything",
   "ten": "Fast Anything",
   "loai": "suutam",
