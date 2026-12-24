@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "clara",
+  "ten": "Clara",
+  "loai": "suutam",
+  "nhom": "Lập trình",
+  "ngay": "2026-12-24",
+  "tom": "Cả đội người và mấy agent AI cùng code một dự án, nhìn vào đâu để biết ai đang làm gì? Clara là công cụ quản lý dự án cho đội dùng coding agent: bảng việc là thư mục file Markdown ngay trong repo, không máy chủ, không cơ sở dữ liệu, không tài khoản.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/sherwinvishesh/clara, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "sherwinvishesh",
+  "nguon": "https://github.com/sherwinvishesh/clara",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/1165183759738309",
+  "soVideo": 113,
+  "anh": "img/clara.jpg"
+ },
+ {
   "id": "rscode",
   "ten": "Rscode",
   "loai": "suutam",
