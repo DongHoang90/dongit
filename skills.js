@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "elephant-goldfish-model",
+  "ten": "Elephant Goldfish Model",
+  "loai": "suutam",
+  "nhom": "Claude Code",
+  "ngay": "2026-12-25",
+  "tom": "Hỏi AI kế hoạch nó vừa viết có ổn không, nó thường bảo ổn: trong cùng một cuộc trò chuyện, AI dễ tin luôn giả định sai của chính nó. Google mở mã nguồn EGM (Elephant-Goldfish Model), plugin miễn phí Apache-2.0, 27.788 sao GitHub (sao kiểm 21/12/2026).",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/google/elephant-goldfish-model, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "google",
+  "nguon": "https://github.com/google/elephant-goldfish-model",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/2158736681677457",
+  "soVideo": 114,
+  "anh": "img/elephant-goldfish-model.jpg"
+ },
+ {
   "id": "clara",
   "ten": "Clara",
   "loai": "suutam",
