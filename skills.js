@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "hr-ats",
+  "ten": "Hr Ats",
+  "loai": "suutam",
+  "nhom": "Trình bày",
+  "ngay": "2026-12-26",
+  "tom": "Công cụ tuyển dụng tiếng Việt, mã nguồn mở (giấy phép MIT) cho AI đọc CV giúp: tạo vị trí với yêu cầu bắt buộc và cộng điểm, kéo thả tối đa 50 tệp mỗi lần (PDF, Word, ảnh). Trước khi gửi AI, hệ thống che tên, số điện thoại, địa chỉ.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/khoavd18/hr-ats, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "khoavd18",
+  "nguon": "https://github.com/khoavd18/hr-ats",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/2033080364055767",
+  "soVideo": 118,
+  "anh": "img/hr-ats.jpg"
+ },
+ {
   "id": "elephant-goldfish-model",
   "ten": "Elephant Goldfish Model",
   "loai": "suutam",
