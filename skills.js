@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "companion-space",
+  "ten": "Companion Space",
+  "loai": "suutam",
+  "nhom": "Làm video",
+  "ngay": "2026-12-27",
+  "tom": "Gia sư AI giảng lại bao nhiêu lần cũng được, còn vẽ đồ thị lên bảng. Companion Space là ứng dụng học mã nguồn mở (Apache-2.0), chạy trên máy tính của bạn: thả sách, slide, đề thi cũ vào để có bản đồ môn học và xem phần nào hay ra thi; 19 gia sư hoạt hình; bấm đúng dòng chưa hiểu để được giảng lại từ đó; bài khó thì tự giải kiểm tra trước rồi mới gợi ý từng bước.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/Johnson-Durui/Companion-Space, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "Johnson-Durui",
+  "nguon": "https://github.com/Johnson-Durui/Companion-Space",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/1216845410772167",
+  "soVideo": 122,
+  "anh": "img/companion-space.jpg"
+ },
+ {
   "id": "100x-engineer-skill",
   "ten": "100X Engineer Skill",
   "loai": "suutam",
