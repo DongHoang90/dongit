@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "100x-engineer-skill",
+  "ten": "100X Engineer Skill",
+  "loai": "suutam",
+  "nhom": "Lập trình",
+  "ngay": "2026-12-27",
+  "tom": "AI viết code chạy ngon, không báo lỗi, mà vẫn có thể sai ngầm. Skill 100x (tác giả tự giới thiệu là cựu kỹ sư Cursor) nhắm vào 10% cuối: biến yêu cầu thành luật luôn đúng (như chia hóa đơn phải khớp tổng tới từng xu, không ai bị âm), tách code thành khối nhỏ và kiểm mọi trạng thái, rồi một mô hình AI thứ hai soi lại, cuối cùng là báo cáo kèm ảnh chụp màn hình.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/DeadInternetStudios/100x-engineer-skill, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "DeadInternetStudios",
+  "nguon": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/30778306431758817",
+  "soVideo": 119,
+  "anh": "img/100x-engineer-skill.jpg"
+ },
+ {
   "id": "hr-ats",
   "ten": "Hr Ats",
   "loai": "suutam",
