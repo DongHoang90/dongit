@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "linger",
+  "ten": "Linger",
+  "loai": "suutam",
+  "nhom": "Claude Code",
+  "ngay": "2026-12-30",
+  "tom": "Trợ lý AI đọc hết hộp thư, nhớ việc, nhắc bạn, mà thư không rời khỏi máy: Linger, trợ lý mã nguồn mở chạy trên máy tính của bạn, repo tạo ngày 10/11/2026, đã hơn 7.000 sao GitHub (sao kiểm 21/12/2026). • Bộ máy PolyStrata giữ phần mô hình hay dùng trên card đồ họa, phần ít dùng ở RAM/ổ cứng: mô hình 125B chạy trên card 12 GB + 64 GB RAM (số nhóm phát triển tự đo).",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/simplexai-labs/linger, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "simplexai-labs",
+  "nguon": "https://github.com/simplexai-labs/linger",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/2324147278153283",
+  "soVideo": 128,
+  "anh": "img/linger.jpg"
+ },
+ {
   "id": "companion-space",
   "ten": "Companion Space",
   "loai": "suutam",
