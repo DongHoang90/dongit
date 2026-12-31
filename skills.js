@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "explainer-video",
+  "ten": "Explainer Video",
+  "loai": "suutam",
+  "nhom": "Giọng nói",
+  "ngay": "2026-12-31",
+  "tom": "Chỉ kể ý tưởng bằng lời mà AI dựng ra cả video hoạt hình giải thích, bạn muốn giảng điều gì trước? Explainer Video là bộ kỹ năng mã nguồn mở (MIT, hơn 5.000 sao GitHub): trợ lý viết mã, giọng đọc và phụ đề, hơn 100 kiểu hình, không tốn tiền tạo ảnh.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/doorlessai/explainer-video, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "doorlessai",
+  "nguon": "https://github.com/doorlessai/explainer-video",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/2153014752027015",
+  "soVideo": 131,
+  "anh": "img/explainer-video.jpg"
+ },
+ {
   "id": "linger",
   "ten": "Linger",
   "loai": "suutam",
