@@ -1,6 +1,28 @@
 // FILE TỰ SINH bởi bot_link.py từ skills.json — sửa skills.json rồi chạy: python bot_link.py
 window.SKILLS = [
  {
+  "id": "affine",
+  "ten": "AFFiNE",
+  "loai": "suutam",
+  "nhom": "Lập trình",
+  "ngay": "2027-01-01",
+  "tom": "Ghi chú của bạn đang nằm trên máy mình hay trên máy chủ của người khác? AFFiNE là app mã nguồn mở hơn 83 nghìn sao GitHub, gộp ghi chú, bảng dữ liệu và bảng trắng; dữ liệu lưu trên máy trước, đám mây chỉ là tùy chọn, nhóm có thể tự host bằng Docker.",
+  "dungKhi": "Xem video hướng dẫn trên kênh Đông Hoàng AI LAB, rồi cài theo câu lệnh bên cạnh.",
+  "can": [
+   "Claude Code",
+   "Xem yêu cầu trong README của tác giả"
+  ],
+  "lenh": "",
+  "file": "",
+  "caiDat": "Mở https://github.com/toeverything/AFFiNE, đọc README và hướng dẫn tôi cài đúng theo tác giả. Đọc code cài đặt trước khi chạy, báo tôi nếu có lệnh tải thêm phần mềm.",
+  "tacGia": "toeverything",
+  "nguon": "https://github.com/toeverything/AFFiNE",
+  "giayPhep": "Theo tác giả (xem README)",
+  "video": "https://www.facebook.com/reel/1175722432111347",
+  "soVideo": 135,
+  "anh": "img/affine.jpg"
+ },
+ {
   "id": "explainer-video",
   "ten": "Explainer Video",
   "loai": "suutam",
